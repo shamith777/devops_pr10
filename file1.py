@@ -1,0 +1,1 @@
+print("Hello from file1.This is main file")
